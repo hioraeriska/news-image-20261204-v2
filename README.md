@@ -21,6 +21,6 @@ days are named in the EXCLUDED strip with the reason they were left out.
 All scenes are drawings, not photographs.
 
 `draw.py` renders the page once into `assets/entry.png` (1024x1024).
-`main.ts` (and the `main.py` fallback) copy that PNG byte-for-byte to
-the output directory, so the program is deterministic: two runs give
-identical bytes.
+`main.ts` is the entrypoint: it copies that PNG byte-for-byte to
+the output directory, so the program is deterministic — two runs
+give identical bytes.
